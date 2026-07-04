@@ -1,0 +1,65 @@
+{
+  "metrics": {
+    "roc_auc": 0.7629,
+    "accuracy": 0.695,
+    "precision": 0.604,
+    "recall": 0.5608,
+    "f1_score": 0.5816
+  },
+  "confusion_matrix": [
+    [
+      483,
+      139
+    ],
+    [
+      166,
+      212
+    ]
+  ],
+  "feature_importance": [
+    {
+      "feature": "contract_type",
+      "importance": 0.5685838460922241
+    },
+    {
+      "feature": "tech_support",
+      "importance": 0.07017562538385391
+    },
+    {
+      "feature": "num_support_calls",
+      "importance": 0.05354373902082443
+    },
+    {
+      "feature": "tenure_months",
+      "importance": 0.05146221071481705
+    },
+    {
+      "feature": "payment_method",
+      "importance": 0.04068892449140549
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 0.04040675237774849
+    },
+    {
+      "feature": "internet_service",
+      "importance": 0.038444336503744125
+    },
+    {
+      "feature": "total_charges",
+      "importance": 0.03764799237251282
+    },
+    {
+      "feature": "senior_citizen",
+      "importance": 0.036013875156641006
+    },
+    {
+      "feature": "has_partner",
+      "importance": 0.03448215499520302
+    },
+    {
+      "feature": "paperless_billing",
+      "importance": 0.028550613671541214
+    }
+  ]
+}
